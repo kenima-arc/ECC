@@ -10,6 +10,20 @@ const { spawnSync } = require('child_process');
 const runner = path.join(__dirname, '..', '..', 'scripts', 'hooks', 'run-with-flags.js');
 const hookScript = path.join(__dirname, '..', '..', 'scripts', 'hooks', 'gateguard-fact-force.js');
 const externalStateDir = process.env.GATEGUARD_STATE_DIR;
+
+// The developer's shell may export GateGuard or hook-gating controls (e.g.
+// GATEGUARD_BASH_ROUTINE_DISABLED=1). Both the spawned runners and the direct
+// loader inherit process.env, so strip every control that changes hook
+// behavior; tests that need one pass it explicitly. GATEGUARD_STATE_DIR is
+// kept because it only relocates test state (see externalStateDir above).
+const INHERITED_HOOK_CONTROLS = ['ECC_GATEGUARD', 'ECC_DISABLED_HOOKS', 'ECC_HOOKS_ENABLED'];
+for (const name of Object.keys(process.env)) {
+  const isGateGuardControl = name.startsWith('GATEGUARD_') && name !== 'GATEGUARD_STATE_DIR';
+  if (isGateGuardControl || INHERITED_HOOK_CONTROLS.includes(name)) {
+    delete process.env[name];
+  }
+}
+
 const tmpRoot = process.env.TMPDIR || process.env.TEMP || process.env.TMP || '/tmp';
 const baseStateDir = externalStateDir || tmpRoot;
 const stateDir = fs.mkdtempSync(path.join(baseStateDir, 'gateguard-test-'));

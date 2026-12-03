@@ -15,6 +15,7 @@ const MODEL_NAMES = Object.freeze({
   haiku: 'flash',
   sonnet: 'pro',
   opus: 'pro',
+  fable: 'pro',
 });
 
 function splitFrontmatter(source, label) {

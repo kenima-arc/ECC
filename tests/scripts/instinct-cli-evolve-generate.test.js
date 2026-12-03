@@ -301,7 +301,7 @@ test('generated agents carry name + description alongside model/tools', () => {
       assert.ok(fm, `${file} has no frontmatter block`);
       assert.strictEqual(fm.name, path.basename(file, '.md'));
       assert.ok(fm.description && fm.description.length > 0, `${file}: description must not be empty`);
-      assert.strictEqual(fm.model, 'sonnet');
+      assert.strictEqual(fm.model, 'fable');
     }
   } finally {
     cleanupDir(root);
