@@ -42,6 +42,8 @@ If conflicting numbers appear, stop and resolve them before drafting.
 ## Asset Guidance
 
 ### Pitch Deck
+Apply the Golden Circle (Why → How → What): open with why the company exists and why the problem matters, then how you solve it differently, then what you sell and what you ask for. The recommended flow below maps onto it — slides 1-2 are **Why**, 3-4 and 9 are **How**, the rest is **What** — and the deck should close by tying the ask back to the Why. See `frontend-slides` for the full rules.
+
 Recommended flow:
 1. company + wedge
 2. problem

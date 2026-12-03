@@ -55,10 +55,10 @@ function assistantEntry(text) {
 // --- getLLMModel ---
 console.log('getLLMModel:');
 
-test('returns haiku by default', () => {
+test('returns fable by default', () => {
   const orig = process.env.ECC_LLM_SUMMARY_MODEL;
   delete process.env.ECC_LLM_SUMMARY_MODEL;
-  assert.strictEqual(getLLMModel(), 'haiku');
+  assert.strictEqual(getLLMModel(), 'fable');
   if (orig !== undefined) process.env.ECC_LLM_SUMMARY_MODEL = orig;
 });
 

@@ -46,6 +46,24 @@ Ask only the minimum needed:
 
 If the user has content, ask them to paste it before styling.
 
+### 2.5 Structure the Story with the Golden Circle
+
+For persuasive decks (proposals, pitches, sales decks, internal pitches for approval), structure the narrative with Simon Sinek's Golden Circle before styling: **Why → How → What**, from the inside out.
+
+| Layer | Question it answers | Typical slides |
+|-------|---------------------|----------------|
+| **Why** | Why does this matter? What purpose, belief, or problem drives it? | Title / hook, problem, vision, why now |
+| **How** | How do we approach it differently? What makes it credible? | Approach, differentiation, principles, proof points |
+| **What** | What exactly are we proposing or delivering? | Solution, features, plan, cost, timeline, ask |
+
+Rules:
+- open with **Why**; never lead with features, price, or the product
+- every **How** and **What** slide must trace back to the stated **Why**
+- the closing slide returns to the **Why** and pairs it with a concrete ask or next step
+- before building, write a one-line Why / How / What outline and confirm it with the user
+
+Skip this for purely informational decks (status updates, teaching material, conference tutorials) unless the user asks for it.
+
 ### 3. Discover Style
 
 Default to visual exploration.
@@ -177,6 +195,7 @@ Use these maxima unless the user explicitly asks for denser slides and readabili
 
 ## Deliverable Checklist
 
+- persuasive decks follow the Golden Circle order: Why → How → What
 - presentation runs from a local file in a browser
 - every slide fits the viewport without scrolling
 - style is distinctive and intentional

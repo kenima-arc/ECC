@@ -45,6 +45,24 @@ Ask only the minimum needed:
 
 If the user has content, ask them to paste it before styling.
 
+### 2.5 ゴールデンサークルでストーリーを構成する
+
+提案書・ピッチ・営業資料・社内承認用プレゼンなど、相手を説得するためのデッキでは、スタイル選定の前にサイモン・シネックのゴールデンサークル理論で構成を組み立てる：内側から外側へ **Why → How → What** の順に語る。
+
+| 層 | 答える問い | 該当するスライド例 |
+|----|-----------|-------------------|
+| **Why（なぜ）** | なぜ重要なのか？どんな目的・信念・課題が原動力か？ | タイトル／フック、課題、ビジョン、なぜ今か |
+| **How（どのように）** | どう違うアプローチを取るのか？何が信頼性を裏付けるのか？ | アプローチ、差別化、原則、実績・根拠 |
+| **What（何を）** | 具体的に何を提案・提供するのか？ | ソリューション、機能、計画、費用、スケジュール、依頼事項 |
+
+ルール：
+- 冒頭は必ず **Why** から始める。機能・価格・製品から入らない
+- すべての **How** と **What** のスライドは、最初に示した **Why** につながっていること
+- 最後のスライドで **Why** に立ち返り、具体的な依頼事項または次のアクションを示す
+- 作り始める前に Why / How / What を一行ずつの構成案にまとめ、ユーザーに確認する
+
+進捗報告・教材・カンファレンスのチュートリアルなど、情報伝達が目的のデッキには、ユーザーから求められない限り適用しない。
+
 ### 3. Discover Style
 
 Default to visual exploration.
@@ -176,6 +194,7 @@ Use these maxima unless the user explicitly asks for denser slides and readabili
 
 ## Deliverable Checklist
 
+- 説得目的のデッキはゴールデンサークルの順序（Why → How → What）に沿っている
 - presentation runs from a local file in a browser
 - every slide fits the viewport without scrolling
 - style is distinctive and intentional
