@@ -41,6 +41,8 @@ If conflicting numbers appear, stop and resolve them before drafting.
 ## Asset Guidance
 
 ### Pitch Deck
+ゴールデンサークル（Why → How → What）を適用する：まず会社の存在理由と課題の重要性（Why）を示し、次にどう違う方法で解決するか（How）、最後に何を提供し何を求めるか（What）を語る。下記の推奨フローとの対応は、スライド 1-2 が **Why**、3-4 と 9 が **How**、残りが **What**。デッキの締めでは依頼事項を Why に結びつける。詳細なルールは `frontend-slides` を参照。
+
 Recommended flow:
 1. company + wedge
 2. problem
